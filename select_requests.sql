@@ -12,9 +12,6 @@ FROM Tracks
 WHERE duration >= 210
 ORDER BY duration DESC;
 
--- Добавляем сборник The Prodigy
-INSERT INTO Compilations (title, year) VALUES ('The Prodigy Greatest Hits 2019 Edition', 2019);
-
 -- 3. Названия сборников, вышедших в период с 2018 по 2020 год включительно.
 SELECT title, year
 FROM Compilations
@@ -26,9 +23,6 @@ SELECT name
 FROM Artists
 WHERE name NOT LIKE '% %'
 ORDER BY name;
-
--- Добавляем композицию/трек Eminem'а
-INSERT INTO Tracks (title, duration, album_id) VALUES ('My Name Is', 260, 3);  -- The Marshall Mathers LP (Eminem)
 
 -- 5. Название треков, которые содержат слово «мой» или «my».
 SELECT title
@@ -43,17 +37,6 @@ FROM Genres g
 LEFT JOIN ArtistGenre ag ON g.id = ag.genre_id
 GROUP BY g.name
 ORDER BY artists_count DESC;
-
--- Добавляем альбом Eminem 2020
-INSERT INTO Albums (title, year) VALUES ('Music to Be Murdered By', 2020);
-
--- Делаем связь исполнителя (Eminem) и альбома (Music to Be Murdered By)
-INSERT INTO ArtistAlbum (artist_id, album_id) VALUES (3, 5);
-
--- Добавлем композиции/треки в альбом (Music to Be Murdered By)
-INSERT INTO Tracks (title, duration, album_id) VALUES ('Godzilla', 210, 5);
-INSERT INTO Tracks (title, duration, album_id) VALUES ('Darkness', 337, 5);
-INSERT INTO Tracks (title, duration, album_id) VALUES ('Unaccommodating', 221, 5);
 
 -- 2. Количество треков, вошедших в альбомы 2019–2020 годов
 SELECT COUNT(t.id) AS tracks_count

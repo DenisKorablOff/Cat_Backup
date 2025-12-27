@@ -25,11 +25,17 @@ INSERT INTO Albums (title, year) VALUES ('Chocolate Starfish and the Hot Dog Fla
 INSERT INTO Albums (title, year) VALUES ('The Marshall Mathers LP', 2000);
 INSERT INTO Albums (title, year) VALUES ('The Fat of the Land', 1997);
 
+-- Дополнительный альбом для не пустого результата запроса (задание 3, пункт 2)
+INSERT INTO Albums (title, year) VALUES ('Music to Be Murdered By', 2020); -- Eminem
+
 -- Связи исполнителей с альбомами
 INSERT INTO ArtistAlbum (artist_id, album_id) VALUES (1, 1);  -- System of a Down → Toxicity
 INSERT INTO ArtistAlbum (artist_id, album_id) VALUES (2, 2);  -- Limp Bizkit → Chocolate Starfish
 INSERT INTO ArtistAlbum (artist_id, album_id) VALUES (3, 3);  -- Eminem → The Marshall Mathers LP
 INSERT INTO ArtistAlbum (artist_id, album_id) VALUES (4, 4);  -- The Prodigy → The Fat of the Land
+
+-- Дополнительная связь для альбома Eminem 2020 года (задание 3, пункт 2)
+INSERT INTO ArtistAlbum (artist_id, album_id) VALUES (3, 5); -- Делаем связь исполнителя (Eminem) и альбома (Music to Be Murdered By)
 
 -- Композиции/Треки + длительность
 INSERT INTO Tracks (title, duration, album_id) VALUES ('Chop Suey!', 200, 1);  -- Toxicity
@@ -40,11 +46,23 @@ INSERT INTO Tracks (title, duration, album_id) VALUES ('The Way I Am', 290, 3); 
 INSERT INTO Tracks (title, duration, album_id) VALUES ('Firestarter', 280, 4); -- The Fat of the Land
 INSERT INTO Tracks (title, duration, album_id) VALUES ('Poison', 370, 4);      -- The Fat of the Land
 
+-- Дополнительный трек для не пустого результата запроса (задание 2, пункт 5)
+INSERT INTO Tracks (title, duration, album_id) VALUES ('My Name Is', 260, 3);  -- The Marshall Mathers LP (Eminem)
+
+-- Дополнительные треки для альбома Eminem 2020 года (задание 3, пункт 2)
+-- Добавлем композиции/треки в альбом (Music to Be Murdered By)
+INSERT INTO Tracks (title, duration, album_id) VALUES ('Godzilla', 210, 5);
+INSERT INTO Tracks (title, duration, album_id) VALUES ('Darkness', 337, 5);
+INSERT INTO Tracks (title, duration, album_id) VALUES ('Unaccommodating', 221, 5);
+
 -- Сборники
 INSERT INTO Compilations (title, year) VALUES ('Their Law: The Singles 1990–2005', 2005);  -- The Prodigy
 INSERT INTO Compilations (title, year) VALUES ('Curtain Call: The Hits', 2005);  -- Eminem
 INSERT INTO Compilations (title, year) VALUES ('Greatest Hitz', 2005);  -- Limp Bizkit
 INSERT INTO Compilations (title, year) VALUES ('Best Rock 2000s Compilation', 2005);  -- System of a Down
+
+-- Дополнительный сборник для не пустого результата запроса (задание 2, пункт 3)
+INSERT INTO Compilations (title, year) VALUES ('The Prodigy Greatest Hits 2019 Edition', 2019); -- The Prodigy
 
 -- Связи композиций/треков со сборниками
 INSERT INTO CompilationTrack (compilation_id, track_id) VALUES (1, 6);  -- Firestarter
