@@ -55,6 +55,20 @@ INSERT INTO Tracks (title, duration, album_id) VALUES ('Godzilla', 210, 5);
 INSERT INTO Tracks (title, duration, album_id) VALUES ('Darkness', 337, 5);
 INSERT INTO Tracks (title, duration, album_id) VALUES ('Unaccommodating', 221, 5);
 
+-- Треки для проверки запроса 5 задания 2
+INSERT INTO Tracks (title, duration, album_id) VALUES ('my own', 200, 3);
+INSERT INTO Tracks (title, duration, album_id) VALUES ('own my', 200, 3);
+INSERT INTO Tracks (title, duration, album_id) VALUES ('my', 200, 3);
+INSERT INTO Tracks (title, duration, album_id) VALUES ('oh my god', 200, 3);
+
+INSERT INTO Tracks (title, duration, album_id) VALUES ('myself', 200, 3);
+INSERT INTO Tracks (title, duration, album_id) VALUES ('by myself', 200, 3);
+INSERT INTO Tracks (title, duration, album_id) VALUES ('bemy self', 200, 3);
+INSERT INTO Tracks (title, duration, album_id) VALUES ('myself by', 200, 3);
+INSERT INTO Tracks (title, duration, album_id) VALUES ('by myself by', 200, 3);
+INSERT INTO Tracks (title, duration, album_id) VALUES ('beemy', 200, 3);
+INSERT INTO Tracks (title, duration, album_id) VALUES ('premyne', 200, 3);
+
 -- Сборники
 INSERT INTO Compilations (title, year) VALUES ('Their Law: The Singles 1990–2005', 2005);  -- The Prodigy
 INSERT INTO Compilations (title, year) VALUES ('Curtain Call: The Hits', 2005);  -- Eminem

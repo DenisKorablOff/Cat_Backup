@@ -27,7 +27,15 @@ ORDER BY name;
 -- 5. Название треков, которые содержат слово «мой» или «my».
 SELECT title
 FROM Tracks
-WHERE title ILIKE '%мой%' OR title ILIKE '%my%';
+WHERE title ILIKE 'my'
+   OR title ILIKE 'my %'
+   OR title ILIKE '% my'
+   OR title ILIKE '% my %'
+   OR title ILIKE 'мой'
+   OR title ILIKE 'мой %'
+   OR title ILIKE '% мой'
+   OR title ILIKE '% мой %'
+ORDER BY title;
 
 -- Задание 3
 
