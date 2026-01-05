@@ -1,10 +1,13 @@
 -- Задание 2
 
--- 1. Название и продолжительность самого длительного трека.
+-- 1. Название и продолжительность самого длительного трека (все треки с максимальной длительностью)
 SELECT title, duration
 FROM Tracks
-ORDER BY duration DESC
-LIMIT 1;
+WHERE duration = (
+    SELECT MAX(duration)
+    FROM Tracks
+)
+ORDER BY title;
 
 -- 2. Название треков, продолжительность которых не менее 3,5 минут.
 SELECT title, duration
